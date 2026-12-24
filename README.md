@@ -6,7 +6,7 @@
     <img src="https://img.shields.io/badge/Flutter-3-02569B?logo=flutter&logoColor=fff" alt="Flutter" />
     <img src="https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=fff" alt="Dart" />
     <img src="https://img.shields.io/badge/Supabase-Auth-3ECF8E?logo=supabase&logoColor=fff" alt="Supabase" />
-    <img src="https://img.shields.io/badge/SQLite-offline-003B57?logo=sqlite&logoColor=fff" alt="SQLite" />
+    <img src="https://img.shields.io/badge/SQLite-on--device-003B57?logo=sqlite&logoColor=fff" alt="SQLite" />
   </p>
   <p><a href="https://galaxystore.samsung.com/detail/com.alvinahmad.finoora"><b>Galaxy Store</b></a></p>
 </div>
@@ -14,8 +14,8 @@
 ### 🇮🇩 Ringkasan
 
 Finoora membantu mencatat langganan, pengeluaran, pemasukan, dan tagihan yang akan datang dalam satu
-aplikasi. Ada anggaran per kategori, kalender transaksi, manajemen kartu dengan saldo, kunci PIN atau
-biometrik, 23 bahasa dan banyak mata uang. Data tersimpan di perangkat (SQLite), login memakai Supabase.
+aplikasi. Ada pemantauan anggaran per kategori, kalender transaksi, manajemen kartu dengan saldo, kunci
+PIN, 23 bahasa dan 24 mata uang. Data tersimpan di perangkat (SQLite), login memakai Supabase.
 
 <p align="center"><img src="assets/promo.gif" width="800" alt="Finoora promo" /></p>
 
@@ -30,23 +30,26 @@ biometrik, 23 bahasa dan banyak mata uang. Data tersimpan di perangkat (SQLite),
 
 Finoora is a mobile app for keeping track of recurring payments and everyday money. You record
 spending, income and upcoming bills, and see where the month is going and which bills
-are due next. Everything works offline on the device; an account is only needed to sign in.
+are due next. Your records are stored on the device; the app needs an internet connection to run, and you
+can use it as a guest without an account.
 
 ## Features
 
-- **Home overview** — monthly total with highest, lowest and active subscription counts.
+- **Home overview** — average, total, highest or lowest spend, with the number of active
+  subscriptions.
 - **Spend, income and upcoming bills** — one form with category, card and due date; brand logos for
   popular services such as Netflix, Spotify and YouTube.
-- **Spending budgets** — monthly limits per category with progress bars and a "left to spend" figure.
+- **Spending budgets** — spending per category against a default limit, with progress bars and a
+  "left to spend" figure.
 - **Transaction calendar** — every payment of the month on a day-by-day strip.
 - **Cards** — add payment cards (masked numbers) whose balance updates with each transaction.
-- **App lock** — PIN or fingerprint / Face ID.
+- **App lock** — 4 or 6 digit PIN.
 - **Personalisation** — light and dark theme, four fonts (Inter, Roboto, Poppins, Open Sans),
-  alternative app icons, many currencies and 23 languages including English and Indonesian.
+  24 currencies and 23 languages including English and Indonesian.
 
 ## Tech stack
 
-Flutter · Dart · SQLite (sqflite) · Supabase Auth · local_auth · Google Mobile Ads · intl / ARB
+Flutter · Dart · SQLite (sqflite) · Supabase Auth · Google Mobile Ads · intl / ARB
 localisation · Provider-style ChangeNotifier state
 
 ## Screenshots
