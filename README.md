@@ -60,6 +60,11 @@ localisation · Provider-style ChangeNotifier state
 
 <sub>Screenshots use demo data.</sub>
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 The source code is kept in a **private repository**. It is available on request for hiring and
