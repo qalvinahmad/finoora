@@ -8,7 +8,6 @@
     <img src="https://img.shields.io/badge/Supabase-Auth-3ECF8E?logo=supabase&logoColor=fff" alt="Supabase" />
     <img src="https://img.shields.io/badge/SQLite-on--device-003B57?logo=sqlite&logoColor=fff" alt="SQLite" />
   </p>
-  <p><a href="https://galaxystore.samsung.com/detail/com.alvinahmad.finoora"><b>Galaxy Store</b></a></p>
 </div>
 
 ### 🇮🇩 Ringkasan
